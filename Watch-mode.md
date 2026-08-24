@@ -27,10 +27,36 @@ It appears on the main screen once a watch is running.
 | **Current healthy streak 42 min (best 2 h 15 m)** | How long it has been clean, and the best it managed |
 | **3 degradation(s); worst FAILED** | How many times it left OK, and how bad it got |
 | **No degradation yet; worst OK** | Nothing has gone wrong so far |
+| **2 reconnects — the stream dropped and came back** | The connection was lost and re-made. Shown only when it happened |
 
 **A degradation is the event, not the duration.** Three short drops and
 one long one both read as degradations; the streak lines are what
 separate them.
+
+**Read the reconnect line together with the degradation line.** Three
+degradations *with* reconnects is a link that dropped — a tunnel, a cell
+hand-over, a caster restart. Three *without* is a station that faltered
+while the connection held. Those are different faults, and only the pair
+tells them apart.
+
+## The app reconnects by itself
+
+A dropped stream is not the end of a watch. The app waits a second and
+tries again, doubling the wait to a minute at most, and goes on doing
+that for as long as the watch runs — so a phone that walks into a
+building, hands over between masts, or meets a caster being restarted
+picks the stream back up without being asked. A stream that expires is
+treated as a drop, and reconnected the same way.
+
+**This cannot turn a bad station into a good one.** The verdict's
+sustain clock resets on the gap, so OK has to be re-earned from the
+reconnection onwards, exactly as it does after any degradation. What
+reconnecting buys is that one bad minute does not cost you the other
+eight hours.
+
+Both editions do this; it is not a paid capability. What it leaves
+behind is the count on the Watch card, the same number under **check 1**,
+and a break in the satellite trails where nothing was measured.
 
 ## What to run, and for how long
 
