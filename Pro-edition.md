@@ -12,6 +12,22 @@ withheld to make the free edition look worse.
 
 These pages cover only what is different.
 
+## Where to get it
+
+Pro is on [Google Play](https://play.google.com/store/apps/details?id=nl.pe1mew.ntripanalyser.pro)
+as a paid app (€5.99 in the Netherlands). It was published on
+2026-10-14, after twelve testers stayed opted in to its closed test for
+fourteen days — thank you.
+
+Newer builds go to an **open test** first, which you can join from the
+store listing. For a paid app that means owning pro; feedback you send
+from the test reaches the author privately.
+
+What helps most is a station where the verdict looks wrong —
+[open an issue](https://github.com/pe1mew/NTRIP-Analyser/issues). The thresholds
+behind every verdict are judgements rather than facts, and a station
+you know well is the best evidence against one.
+
 | | |
 |---|---|
 | **[Watch mode](Watch-mode)** | Keep measuring for hours: availability, streaks, degradations |
